@@ -8,6 +8,8 @@ input type="file" id="imageFile" accept="image/*" /
 
 Hiermee kan je bijvoorbeeld alleen audio kiezen bij een bestand uploaden.
 
+https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/accept
+
 ## Supports
 
 Met @supports kan je goed styling maken in CSS en als het niet gesupport word dan word het niet gebruikt. Dit is handig met wat nieuwere selectors in CSS. Als je meerdere dingen wilt supporten dan kan je na de () and toevoegen en dan de volgende ()
