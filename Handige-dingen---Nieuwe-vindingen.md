@@ -6,5 +6,8 @@ input type="file" id="imageFile" accept="image/*" /
 
 Hiermee kan je bijvoorbeeld alleen audio kiezen bij een bestand uploaden.
 
+Met @supports kan je goed styling maken in CSS en als het niet gesupport word dan word het niet gebruikt. Dit is handig met wat nieuwere selectors in CSS
 
-Voor Figma heb ik Stark gedownload, hiermee kan je color contrasten checken voor acesablity en als deze niet goed genoeg waren kon je een makkelijk vervangende kleur kiezen hiervoor
+
+
+Voor Figma heb ik Stark gedownload, hiermee kan je color contrasten checken voor acesablity en als deze niet goed genoeg waren kon je een makkelijk vervangende kleur kiezen hiervoor.
