@@ -1,5 +1,7 @@
 input type="file" id="soundFile" accept="audio/*" /
+
 input type="file" id="videoFile" accept="video/*" /
+
 input type="file" id="imageFile" accept="image/*" /
 
 Hiermee kan je bijvoorbeeld alleen audio kiezen bij een bestand uploaden.
