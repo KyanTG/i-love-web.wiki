@@ -16,6 +16,3 @@ Met @supports kan je goed styling maken in CSS en als het niet gesupport word da
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/@supports
 
-## Stark
-
-Voor Figma heb ik Stark gedownload, hiermee kan je color contrasten checken voor acesablity en als deze niet goed genoeg waren kon je een makkelijk vervangende kleur kiezen hiervoor.
