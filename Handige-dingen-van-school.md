@@ -21,15 +21,15 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/@supports
 
 ## Image scaling and size
 
-Avif / WebP is veel kleiner dan JPG maar is veel kleiner waardoor performance waarschijnlijk een stuk beter is. Avif is alleen een stukje mooier dan WebP. Je moet hier wel fallbacks voor gebruiken door.
+Avif / WebP is veel kleiner dan JPG maar is veel kleiner waardoor performance waarschijnlijk een stuk beter is. Avif is alleen een stukje mooier dan WebP. Je moet hier wel fallbacks voor gebruiken door. Code hieronder
 
 ### HTML
 
-picture>
-source srcset="" type="image/avif"
-source srcset="" type="image/webp"
-img src="foto.jpg"
-/picture
+* picture>
+* source srcset="" type="image/avif"
+* source srcset="" type="image/webp"
+* img src="foto.jpg"
+* /picture
 
 ### CSS
 
