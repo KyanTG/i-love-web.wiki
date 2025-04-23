@@ -25,11 +25,11 @@ Avif / WebP is veel kleiner dan JPG maar is veel kleiner waardoor performance wa
 
 ### HTML
 
-<picture> 
-<source srcset="" type="image/avif"> 
-<source srcset="" type="image/webp">
-<img src="foto.jpg"> 
-</picture>
+picture>
+source srcset="" type="image/avif"
+source srcset="" type="image/webp"
+img src="foto.jpg"
+/picture
 
 ### CSS
 
