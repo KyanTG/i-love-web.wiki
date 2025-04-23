@@ -16,3 +16,5 @@ Met @supports kan je goed styling maken in CSS en als het niet gesupport word da
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/@supports
 
+
+## DPR device pixel per ratio - belangrijk
