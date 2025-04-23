@@ -31,6 +31,8 @@ Avif / WebP is veel kleiner dan JPG maar is veel kleiner waardoor performance wa
 * img src="foto.jpg"
 * /picture
 
+je kan ook nog source media="(max-width: 500px)" srcset="image.avif" 
+
 ### CSS
 
 background-image: url('duck.jpg')
