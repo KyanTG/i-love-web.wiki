@@ -19,3 +19,9 @@ https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Perfor
 handig om naar te kijken zodra je complexe animaties moet ontwerpen in figma
 
 https://www.youtube.com/watch?v=vCru1T5ajF8
+
+## figma sections for animations / transitions
+
+https://www.youtube.com/watch?v=5GzLA_JkZ14
+
+erg handig bij ruimere animaties waardoor je makkelijk een duidelijke indeling kan maken, ook handig voor bijvoorbeeld teruggaan buttons naar de vorige pagina hiermee stuk eenvoudiger
