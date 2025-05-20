@@ -7,3 +7,15 @@ Voor Figma heb ik Stark gedownload, hiermee kan je color contrasten checken voor
 Handig als je een eigen tab indeling wilt maken ipv. de automatische.
 
 https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/tabIndex
+
+## javascript more performance maken
+
+Handig bij veel javascript code.
+
+https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Performance/JavaScript
+
+## complexe figma ontwerpen met animaties
+
+handig om naar te kijken zodra je complexe animaties moet ontwerpen in figma
+
+https://www.youtube.com/watch?v=vCru1T5ajF8
