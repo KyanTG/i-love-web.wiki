@@ -25,3 +25,7 @@ https://www.youtube.com/watch?v=vCru1T5ajF8
 https://www.youtube.com/watch?v=5GzLA_JkZ14
 
 erg handig bij ruimere animaties waardoor je makkelijk een duidelijke indeling kan maken, ook handig voor bijvoorbeeld teruggaan buttons naar de vorige pagina hiermee stuk eenvoudiger
+
+## handige tips voor goede site
+
+https://www.youtube.com/watch?v=qyomWr_C_jA
