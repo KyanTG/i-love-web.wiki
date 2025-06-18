@@ -29,3 +29,13 @@ erg handig bij ruimere animaties waardoor je makkelijk een duidelijke indeling k
 ## handige tips voor goede site
 
 https://www.youtube.com/watch?v=qyomWr_C_jA
+
+## media (hover)
+
+Handig om toe te voegen aan code op :hovers zodat het alleen gesupport word door toestellen met een mouse / mousepad https://developer.mozilla.org/en-US/docs/Web/CSS/@media/hover
+
+## CSS carrousel zonder buttons in html / javascript 
+
+handig voor CSS only carrousels, word nog niet goed ondersteund dus handig om met @supports te gebruiken zodat je een scrollbar hebt als fallback
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_overflow/CSS_carousels
