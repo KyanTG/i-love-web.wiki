@@ -25,4 +25,27 @@ Gebruik geen AI ( behalve als je weet wat je doet ).
 
 
 
+# Vasilis van Gemert 
+
+## Toegankelijkheid volgens Vasilis
+
+- Maakt speciale klokken zoals een klok met 100seconden in 1 minuut en 10 uur in een dag.
+- expirimenteert veel met klokken in CSS zo een klok gemaakt op alfabetische volgorde en die is verschillend in bijvoorbeeld in het Engels.
+- https://vasilis.nl/
+- toegankelijkheid staat niet gelijk aan een prettige ervaring, maar dit zou het wel moeten zijn.
+- bij toegankelijkheid houdt je met IEDEREEN rekening. 1: Consider all contexts, 2: Be consistent, 3: Prioritise content, 4: Add value
+
+### Exclusive Design
+
+Opdracht die met 1 persoon die blind was, dus daar lag de focus op. Voor dit persoon heeft hij diverse websites opnieuw gemaakt zodat het voor hem wel prettig was om de website te gebruiken.
+
+De blinde klant vroeg ook om geanimeerde illustraties, als eerst begon Vasilis met het geven van alt teksten aan animaties zodat het leuk klonk waardoor hij erna de animaties kon realiseren.
+
+- Tijdens de presentatie liet hij een voorbeeld zien van een website met een screenreader dat veel websites wel toegankelijk zijn maar het vaak een paar minuten duurt voor een blind persoon het gewenste linke of button heeft gevonden. Dit betekend dus niet dat zon website prettig is om te gebruiken maar wel toegankelijk.
+
+
+
+
+
+
 
