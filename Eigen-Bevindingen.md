@@ -39,3 +39,7 @@ Handig om toe te voegen aan code op :hovers zodat het alleen gesupport word door
 handig voor CSS only carrousels, word nog niet goed ondersteund dus handig om met @supports te gebruiken zodat je een scrollbar hebt als fallback
 
 https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_overflow/CSS_carousels
+
+## Javascript If & Else
+
+https://www.youtube.com/shorts/Zmx0Ou5TNJs
