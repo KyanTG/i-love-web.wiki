@@ -39,8 +39,8 @@ background-image: url('duck.jpg')
 
 ### Fonts
 
-lineheight: 1.4
-fontsize: 16px / 1em
-max-width: 10-12 words or 55-75ch
-text-wrap: pretty = makes it prettier easy to read
-text-wrap: balance = makes it balanced so all rules are evenly long
+* lineheight: 1.4
+* fontsize: 16px / 1em
+* max-width: 10-12 words or 55-75ch
+* text-wrap: pretty = makes it prettier easy to read
+* text-wrap: balance = makes it balanced so all rules are evenly long
