@@ -47,3 +47,5 @@ https://www.youtube.com/shorts/Zmx0Ou5TNJs
 ## :has CSS 
 
 Met :has kan je gave dingen doen, zoals als een formulier invalid is kan je deze een kleur meegeven door bijvoorbeeld dit te typen form:has(:user-invalid) { background: red; }
+
+https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:has
