@@ -16,6 +16,20 @@ Mensen uit de squad die vroeger dan 2000 geboren zijn
 
 https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=2526&filter[birthdate][_lt]=2000-01-01
 
+
+# SEO GEO & Performance Les Krijn
+
+
+- Lighthouse 100% Is haalbaar met een grote site. Ondanks dat je het weinig ziet.
+- robots.txt is erg belangrijk, anders kan die niet gevonden worden. Ook voor SEO.
+- Alt attributes zijn ook erg nuttig voor een hoge SEO score.
+- Met meerdere talen belangrijk om hreflang te geven voor hoge SEO score.
+- Itemscope Itemprop="mainEntity" Itemtype kan je onderwater extra data meegeven, dit is handig om extra mee te geven voor LLM's etc. Voorbeeld met vragen en antwoorden, reviews en nog meer. ( link voor meer informatie = https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/itemprop & https://developers.google.com/search/docs/appearance/structured-data/search-gallery )
+- 
+
+
+
+
 Mensen uit de squad die tussen 2 sdatums zijn geboren
 
 https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=2526&filter[birthdate][_between]=2000-01-01,2008_01_01
