@@ -42,5 +42,9 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 
 - Mensen kopen sneller dingen op snellere sites ( als de producten goed zijn ). 
 - Op google search control kan je kijken welke paginas het goed doen en welke paginas vaak worden laten zien. Ook kan je je eigen website opzoeken. ( https://search.google.com/search-console/welcome?utm_source=about-page )
-- 
+
+
+## UX & PERFORMANCE
+
+- https://www.speedcurve.com/features/performance-monitoring/  https://www.speedcurve.com/web-performance-guide/ Erg handig!
 
