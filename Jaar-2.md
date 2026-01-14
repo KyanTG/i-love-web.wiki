@@ -95,5 +95,5 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 
 ### Altijd meer uur rekenen dan nodig in een opdracht, omdat je ook je pensioen moet regelen. Dus stel je denkt 20 uur werk eraan reken dan 30/40 uur. En als ze bieden om bijvoorbeeld tussen de 4 / 8k te betalen, probeer dan altijd zo hoog mogelijk te rekenen.
 
-### Als je begint net na de opleiding reken dan minimaal 50 per uur. Ook praat je als ZZPer ex btw dus dat komt er nog bovenop.
+### Als je begint net na de opleiding reken dan minimaal 50 per uur. Ook praat je als ZZPer ex btw dus dat komt er nog bovenop. Bij hoge bedragen en grote opdrachten 50/50 dus half van tevoren half erna
 
