@@ -91,3 +91,5 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 - Bij inschatting van kosten een tijdrange geven per onderdeel, ook verschillende kosten ( laag & Hoog ) aan hoe lastig het is.
 
 
+## Handig is ook om eigendom van code te zetten in offerte.
+
