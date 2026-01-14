@@ -91,5 +91,7 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 - Bij inschatting van kosten een tijdrange geven per onderdeel, ook verschillende kosten ( laag & Hoog ) aan hoe lastig het is.
 
 
-## Handig is ook om eigendom van code te zetten in offerte.
+### Handig is ook om eigendom van code te zetten in offerte.
+
+### Altijd meer uur rekenen dan nodig in een opdracht, omdat je ook je pensioen moet regelen. Dus stel je denkt 20 uur werk eraan reken dan 30/40 uur. En als ze bieden om bijvoorbeeld tussen de 4 / 8k te betalen, probeer dan altijd zo hoog mogelijk te rekenen.
 
