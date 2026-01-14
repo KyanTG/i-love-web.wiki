@@ -51,4 +51,6 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 - https://www.speedcurve.com/features/performance-monitoring/
 - https://www.speedcurve.com/web-performance-guide/ 
 
+# Offerte naar Oplevering les Dorien
+
 
