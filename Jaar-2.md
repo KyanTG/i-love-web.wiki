@@ -51,6 +51,8 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 - https://www.speedcurve.com/features/performance-monitoring/
 - https://www.speedcurve.com/web-performance-guide/ 
 
+
+
 # Offerte naar Oplevering les Dorien
 
 ## Handig voor administratie:
@@ -82,6 +84,10 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 
 **Server**: Kosten ervan bijzetten en bepalen hoe groot, in overleg met de opdrachtgever.
 **CMS**: Laten zien wat je gaat gebruiken zodat de opdrachtgever het weet, ook een goed CMS systeem zodat de klant nog dingetjes kan aanpassen.
-**De website**: Alles wat erinzit met beschrijving ervan zoals filtersysteem en de fucntie
+**De website**: Alles wat erinzit met beschrijving ervan zoals filtersysteem en de functie.
+
+### Begroting
+
+- Bij inschatting van kosten een tijdrange geven per onderdeel, ook verschillende kosten ( laag & Hoog ) aan hoe lastig het is.
 
 
