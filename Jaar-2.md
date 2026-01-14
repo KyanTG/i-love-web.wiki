@@ -53,4 +53,35 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 
 # Offerte naar Oplevering les Dorien
 
+## Handig voor administratie:
+
+- Moneybird
+
+## Wat mag je op je bedrijf als kosten zetten om belasting af te trekken
+
+- Laptop
+- Fonts
+- Kennis & Boeken & Software
+- Rijkosten
+
+## Hoe kom je aan **Projecten**
+
+- Het allerbelangrijkste is netwerken! 
+- Eerst bij een bedrijf werken en goede skills bouwen, en erna na 2 jaar langzaam opbouwen naar ZZP.
+
+## Wat wil de opdrachtgever ECHT
+
+- Als je geen kantoor hebt kan je afspreken in kantoor voor wat de opdrachtgever wilt.
+- Communicate is key bij freelancen!
+- Het is ook veel samenwerken met opdracht zodat je niet in de knoop komt kwa tijd.
+- Goede offerte, hoe grotere opdracht hoe uitgebreider vaak.
+
+## Offerte
+
+### **Scope**: Wat valt er binnen de opdracht?
+
+**Server**: Kosten ervan bijzetten en bepalen hoe groot, in overleg met de opdrachtgever.
+**CMS**: Laten zien wat je gaat gebruiken zodat de opdrachtgever het weet, ook een goed CMS systeem zodat de klant nog dingetjes kan aanpassen.
+**De website**: Alles wat erinzit met beschrijving ervan zoals filtersysteem en de fucntie
+
 
