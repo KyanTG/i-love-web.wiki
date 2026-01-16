@@ -43,6 +43,37 @@ De blinde klant vroeg ook om geanimeerde illustraties, als eerst begon Vasilis m
 
 - Tijdens de presentatie liet hij een voorbeeld zien van een website met een screenreader dat veel websites wel toegankelijk zijn maar het vaak een paar minuten duurt voor een blind persoon het gewenste linke of button heeft gevonden. Dit betekend dus niet dat zon website prettig is om te gebruiken maar wel toegankelijk.
 
+# Marcel Fleuren
+
+## Wie is hij?
+
+- Freelance Typescript developer / Fullstack developer
+- Werkt in nonprofit / culturele sector
+- Afgestudeerd CMD 2020
+- Co founder van 010 Coding Collective
+
+### Zijn Quote
+
+- De beste code is code die je misschien nooit hoeft te schrijven.
+
+
+## Power Tips!
+
+- Code moet waarden bieden, niet onnodig zijn.
+
+
+## Product Bouwers zijn hier goed in.
+
+- Welk probleem is het waard om op te lossen?
+- Wat is het minimale dat waarde levert?
+- Hoe maken we de uitkomsten van onze keuzes meetbaar?
+
+## Code
+
+- je hebt ook een <meter> in HTML daarmee kan je bepalen hoe sterk het wachtwoord moet zijn door middel van javascript toe te voegen op het <input> attribute.
+- je hebt ook een <dialog> element in HTML en daarmee kan je een soort popup geven als feedback! erg handig!
+
+
 
 
 
