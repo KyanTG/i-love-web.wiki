@@ -95,5 +95,95 @@ https://fdnd.directus.app/items/person?filter[squads][squad_id][cohort][_eq]=252
 
 ### Altijd meer uur rekenen dan nodig in een opdracht, omdat je ook je pensioen moet regelen. Dus stel je denkt 20 uur werk eraan reken dan 30/40 uur. En als ze bieden om bijvoorbeeld tussen de 4 / 8k te betalen, probeer dan altijd zo hoog mogelijk te rekenen.
 
-### Als je begint net na de opleiding reken dan minimaal 50 per uur. Ook praat je als ZZPer ex btw dus dat komt er nog bovenop. Bij hoge bedragen en grote opdrachten 50/50 dus half van tevoren half erna
+### Als je begint net na de opleiding reken dan minimaal 50 per uur. Ook praat je als ZZPer ex btw dus dat komt er nog bovenop. Bij hoge bedragen en grote opdrachten 50/50 dus half van tevoren half erna.
+
+# CSS Frameworks talk Krijn
+
+## Grote CSS problemen
+
+- Scope
+- Naming Things
+- Volgorde
+- Cascade
+- Selectors & Speciafity
+- Gebrek aan imports/partials/functions
+- Variabelen / custom props
+- Vendor prefixes
+- "Geen Programmeertaal te beperkt"
+- Cross-browsers support
+- Oude CSS terugvinden
+
+
+## Wat voor "CSS" is er
+
+- De dingen hieronder zijn preproccessors die andere soort extra functies hebben ivm CSS, dit word dan automatisch berekend naar gewone CSS want browsers kunnen alleen CSS herkennen.
+- een of meerdere van onderstaande dingen ga je tegenkomen op je Stage!!! Dus kijk dan in de documentatie van onderstaande onderdelen. Je kan dit ook samenvoegen.
+
+### SASS 
+### {LESS}
+### Stylus
+### Bourbon
+### Susy
+### BEM
+### ITCSS
+### SMACSS
+### CUBECSS
+
+- Ook heb je normalize.css dit ga je tegenkomen! Het is een soort standaard stylesheet.
+
+## CSS frameworks / UI toolkits
+
+### Bootstrap 
+### Bulma
+### Foundation
+### ShadCN ( groot in react )
+
+## Utility first frameworks 
+
+### Tachyons
+### Tailwindcss
+
+## CSS in JS ( ook wel hell )
+
+### StyledComponents
+### StyleX
+
+## CSS Tools 
+
+### PostCSS ( compiler wat het meer ondersteund maakt op browsers die bepaalde css nog niet ondersteunen, dit zit ookal standaard in Sveltekit! )
+### LightningCSS 
+### CSSNano
+
+## Build Tools
+
+### Vite ( zit al in sveltekit automatisch )
+### Grunt
+### Gulp
+### WebPack
+### Rollup.js
+
+## Global Styles
+
+### Sveltekit :global()
+### Vue <style scoped>
+### Astro <style is:global>
+### E11TY <style webc:scoped>
+
+- allemaal hetzelfde maar toch net anders in werking 
+
+## CSS Standaarden 
+
+- Allemaal bruikbaar!!! en te vinden op MDN!!!
+
+### @scope ( Erg handig! voor global styling zonder frameworks )
+### Custom Props
+### @layers 
+### if() ( nog limited functie )
+
+## Uitdaging ( CSS & JS )
+
+### Vaak een zooitje
+### Check altijd package.json laatste versie altijd belangrijk! & Documentatie daarvan
+### Hou het simpel, dus gewoon met standaarden als het kan.
+### Denk forwards & Backwards compatibility ( ke hebt daarbij Progressive Enhancement nodig )
 
