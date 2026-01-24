@@ -53,3 +53,9 @@ https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:has
 ## Bepalen of animaties op je CPU of GPU draaien, belangrijk voor performance.
 
 https://css-triggers.com/
+
+## Promise.all
+
+Maakt het laden van data een stuk sneller, laadt alles in 1x inplaats van alles apart.
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all
